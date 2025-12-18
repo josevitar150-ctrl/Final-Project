@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND IMAGE RESTORED */
+body {
+    font-family: Poppins, sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("js/img/logo.jpg") center / cover fixed no-repeat;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(13, 71, 161, 0.95);
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-right: 15px;
+}
+
+/* HERO */
+.hero {
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h2 {
+    color: white;
+    font-size: 40px;
+}
+
+.hero-content p {
+    color: #eee;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.95);
+    width: 360px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+}
+
+.card h3 {
+    text-align: center;
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 15px;
+    background: #0d47a1;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #08306b;
+}
+
+h4 {
+    margin: 12px 0;
+    color: #0d47a1;
+    text-align: center;
+}

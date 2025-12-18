@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RapidDrop Courier Service</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <img src="css/js/img/logo.jpg" class="logo">
+    <h1 class="brand">RapidDrop Courier Service</h1>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-content">
+        <h2>Courier Service System</h2>
+        <p>Track Parcels • Manage Deliveries • Payments</p>
+    </div>
+</header>
+
+<!-- MAIN -->
+<section class="container">
+
+    <div class="card">
+        <h3>Courier Tracking</h3>
+
+        <!-- PARCEL LOCATION -->
+        <label>Parcel Location</label>
+        <select id="locationInput">
+            <option value="">-- Select Location --</option>
+            <option value="pateros">Pateros</option>
+            <option value="taguig">Taguig</option>
+        </select>
+
+        <!-- DELIVERY STATUS -->
+        <label>Delivery Status</label>
+        <select id="deliveryStatus">
+            <option value="Parcel Accepted">Parcel Accepted</option>
+            <option value="In Transit">In Transit</option>
+            <option value="Out for Delivery">Out for Delivery</option>
+            <option value="Delivered">Delivered</option>
+        </select>
+
+        <!-- PAYMENT -->
+        <label>Payment Method</label>
+        <select id="paymentMethod">
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="GCash">GCash</option>
+        </select>
+
+        <button onclick="trackParcel()">Track Parcel</button>
+
+        <div id="trackResult"></div>
+        <div id="mapContainer"></div>
+        <div id="userLocation"></div>
+    </div>
+
+</section>
+
+<script src="css/js/app.js"></script>
+</body>
+</html>
